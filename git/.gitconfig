@@ -1,0 +1,20 @@
+[user]
+    name = l3fn
+    email = 134861061+l3fn@users.noreply.github.com
+
+[alias]
+    st = status
+    cm = commit -m
+    sw = switch
+
+[core]
+    editor = nvim
+
+[diff]
+    tool = nvimdiff
+
+[merge]
+    tool = nvimdiff
+
+[init]
+    defaultBranch = main
